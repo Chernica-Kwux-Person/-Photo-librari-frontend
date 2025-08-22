@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no, user-scalable=no, viewport-fit=cover">
+    <title>Фотогалерея VKMA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <header class="header">
+            <h1>Моя Фотогалерея</h1>
+            <header class="header">
+            <h1>Моя Фотогалерея</h1>
+
+            <div class="user-profile">
+                <img id="user-avatar" src="" alt="Аватар пользователя">
+                <span id="user-name">Загрузка...</span>
+            </div>
+            </header>
+
+        <main class="content">
+        </header>
+
+        <main class="content">
+            <section class="upload-section">
+                <h2>Загрузить новое фото</h2>
+                <form id="upload-form">
+                    <input type="text" id="photo-title" placeholder="Введите название фото" required>
+                    <input type="text" id="photo-tags" placeholder="Теги через запятую (например, природа, лето)">
+                    <input type="file" id="photo-file" accept="image/*" required>
+                    <button type="submit">Загрузить</button>
+                </form>
+            </section>
+            
+            <section class="gallery-section">
+                <h2>Загруженные фото</h2>
+                
+                <div class="filter-container">
+                    <input type="search" id="search-input" placeholder="Поиск по названию...">
+                    <select id="tag-filter">
+                        <option value="">Все теги</option>
+                        </select>
+                </div>
+
+                <div id="photo-gallery" class="photo-gallery">
+                    <p id="loading-text">Загрузка фотографий...</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script type="module" src="script.js"></script>
+<div id="photo-modal" class="modal">
+        <div class="modal-content">
+            <span id="modal-close-btn" class="modal-close-btn">&times;</span>
+            <img id="modal-image" src="" alt="Увеличенное фото">
+            <h3 id="modal-title"></h3>
+            <div id="modal-tags" class="tags-container">
+                </div>
+        </div>
+    </div>
+    </body>
+</html>
+</body>
+</html>

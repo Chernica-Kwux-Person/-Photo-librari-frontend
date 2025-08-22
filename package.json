@@ -1,0 +1,20 @@
+{
+  "name": "frontend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "vite --host",
+    "build": "vite build",
+    "deploy": "vite build && vk-miniapps-deploy"
+  },
+  "devDependencies": {
+    "vite": "^7.1.2"
+  },
+  "dependencies": {
+    "@vitejs/plugin-legacy": "^7.2.1",
+    "@vkontakte/vk-bridge": "^2.15.7",
+    "@vkontakte/vk-miniapps-deploy": "^1.0.0",
+    "terser": "^5.43.1"
+  }
+}
